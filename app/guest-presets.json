@@ -1,4 +1,200 @@
 {
   "version": 1,
-  "guests": []
+  "guests": [
+    {
+      "id": "guest-margie",
+      "name": "Margie",
+      "avatar": {
+        "body": "woman",
+        "outfit": "pink",
+        "skin": "porcelain",
+        "hair": "long",
+        "color": "gold",
+        "eyewear": "none",
+        "headwear": "none",
+        "accessory": "hoops",
+        "detail": "blush"
+      }
+    },
+    {
+      "id": "guest-cherry",
+      "name": "Cherry",
+      "avatar": {
+        "body": "woman",
+        "outfit": "cranberry",
+        "skin": "peach",
+        "hair": "bob",
+        "color": "ink",
+        "eyewear": "round",
+        "headwear": "none",
+        "accessory": "none",
+        "detail": "none"
+      }
+    },
+    {
+      "id": "guest-clybel",
+      "name": "Clybel",
+      "avatar": {
+        "body": "woman",
+        "outfit": "teal",
+        "skin": "honey",
+        "hair": "waves",
+        "color": "coffee",
+        "eyewear": "none",
+        "headwear": "none",
+        "accessory": "candy",
+        "detail": "freckles"
+      }
+    },
+    {
+      "id": "guest-rita",
+      "name": "Rita",
+      "avatar": {
+        "body": "woman",
+        "outfit": "plum",
+        "skin": "sand",
+        "hair": "ponytail",
+        "color": "chestnut",
+        "eyewear": "stars",
+        "headwear": "none",
+        "accessory": "none",
+        "detail": "mole"
+      }
+    },
+    {
+      "id": "guest-alec",
+      "name": "Alec",
+      "avatar": {
+        "body": "woman",
+        "outfit": "cream",
+        "skin": "peach",
+        "hair": "twinBraids",
+        "color": "rose",
+        "eyewear": "stars",
+        "headwear": "none",
+        "accessory": "candy",
+        "detail": "blush"
+      }
+    },
+    {
+      "id": "guest-dorothy",
+      "name": "Dorothy",
+      "avatar": {
+        "body": "woman",
+        "outfit": "pink",
+        "skin": "porcelain",
+        "hair": "lob",
+        "color": "chestnut",
+        "eyewear": "none",
+        "headwear": "none",
+        "accessory": "hoops",
+        "detail": "mole"
+      }
+    },
+    {
+      "id": "guest-arah",
+      "name": "Arah",
+      "avatar": {
+        "body": "woman",
+        "outfit": "blue",
+        "skin": "sand",
+        "hair": "curtain",
+        "color": "teal",
+        "eyewear": "none",
+        "headwear": "none",
+        "accessory": "scarf",
+        "detail": "stud"
+      }
+    },
+    {
+      "id": "guest-paolo",
+      "name": "Paolo",
+      "avatar": {
+        "body": "man",
+        "outfit": "blue",
+        "skin": "sand",
+        "hair": "quiff",
+        "color": "ink",
+        "eyewear": "none",
+        "headwear": "none",
+        "accessory": "none",
+        "detail": "goatee"
+      }
+    },
+    {
+      "id": "guest-caleb",
+      "name": "Caleb",
+      "avatar": {
+        "body": "man",
+        "outfit": "evergreen",
+        "skin": "porcelain",
+        "hair": "messy",
+        "color": "copper",
+        "eyewear": "round",
+        "headwear": "none",
+        "accessory": "bowTie",
+        "detail": "freckles"
+      }
+    },
+    {
+      "id": "guest-rocky",
+      "name": "Rocky",
+      "avatar": {
+        "body": "man",
+        "outfit": "cranberry",
+        "skin": "ebony",
+        "hair": "afro",
+        "color": "ink",
+        "eyewear": "shades",
+        "headwear": "none",
+        "accessory": "none",
+        "detail": "none"
+      }
+    },
+    {
+      "id": "guest-ronald",
+      "name": "Ronald",
+      "avatar": {
+        "body": "man",
+        "outfit": "gold",
+        "skin": "honey",
+        "hair": "lowFade",
+        "color": "coffee",
+        "eyewear": "none",
+        "headwear": "none",
+        "accessory": "headphones",
+        "detail": "beard"
+      }
+    },
+    {
+      "id": "guest-shaun",
+      "name": "Shaun",
+      "avatar": {
+        "body": "man",
+        "outfit": "teal",
+        "skin": "peach",
+        "hair": "curls",
+        "color": "gold",
+        "eyewear": "square",
+        "headwear": "none",
+        "accessory": "none",
+        "detail": "mustache"
+      }
+    },
+    {
+      "id": "guest-julius",
+      "name": "Julius",
+      "avatar": {
+        "body": "man",
+        "outfit": "plum",
+        "skin": "honey",
+        "hair": "buzz",
+        "color": "teal",
+        "eyewear": "none",
+        "headwear": "none",
+        "accessory": "giftPin",
+        "detail": "none"
+      }
+    }
+  ]
 }

@@ -1,10 +1,9 @@
 import type { Guest } from "./guest-roster";
 
-export const demoGuests: readonly Guest[] = ["Alex", "Bea", "Cam", "Dani", "Jules", "Sam"].map((name) => ({
-  id: `demo-${name}`,
-  name,
-  avatar: null,
-}));
+import presets from "./guest-presets.json";
+import { parseGuestRoster } from "./guest-roster";
+
+export const demoGuests: readonly Guest[] = parseGuestRoster(presets).guests;
 
 export function createDraw(guests: readonly Guest[]): ReadonlyMap<string, string> {
   if (guests.length < 2) return new Map();

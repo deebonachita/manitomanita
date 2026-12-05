@@ -235,7 +235,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
               <span>Manito</span>{" "}
               <span>Manita</span>
             </h1>
-            <p className="welcome-caption">Secret Santa</p>
+            <p className="welcome-caption">Leadership 113</p>
             <button className="game-button" onClick={enterExchange} disabled={busy}>
               {busy ? "Loading guests…" : "Enter"}<span className="button-arrow" aria-hidden="true" />
             </button>
@@ -307,21 +307,14 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
               </p>
             )}
             {error && <p className="customization-error" role="alert">{error}</p>}
+            <button className="game-button game-button--secondary" onClick={editWishlist} disabled={busy}>
+              {guestWishlist.length ? "Edit Wishlist" : "Add Wishlist"}
+            </button>
             {drawStatus !== "open" && !isDemo && (
               <button className="game-button game-button--secondary" onClick={checkDrawStatus} disabled={busy}>
                 Check draw status
               </button>
             )}
-            <button className="game-button game-button--secondary avatar-edit-button" onClick={editAvatar} disabled={busy}>
-              {guestAvatar && <PixelAvatar look={guestAvatar} />}
-              Edit my avatar
-            </button>
-            <button className="game-button game-button--secondary" onClick={editWishlist} disabled={busy}>
-              {guestWishlist.length ? "Edit my wishlist" : "Add my wishlist"}
-            </button>
-            <button className="game-button game-button--secondary" onClick={returnToGuests} disabled={busy}>
-              Change name
-            </button>
           </>
         )}
 
@@ -392,6 +385,9 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
                 <span className="match-name">{recipient?.name}</span>
               </h1>
             </div>
+            <p className="screen-caption" role="note">
+              Take a screenshot now! You can only see your Manito once.
+            </p>
             <section className="wishlist-paper result-wishlist" aria-labelledby="result-wishlist-title">
               <h2 id="result-wishlist-title">Wishlist</h2>
               {recipientWishlist.length ? (
