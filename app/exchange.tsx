@@ -235,7 +235,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
               <span>Manito</span>{" "}
               <span>Manita</span>
             </h1>
-            <p className="welcome-caption">Leadership 113</p>
+            <p className="welcome-caption">L113 Christmas Party</p>
             <button className="game-button" onClick={enterExchange} disabled={busy}>
               {busy ? "Loading guests…" : "Enter"}<span className="button-arrow" aria-hidden="true" />
             </button>
