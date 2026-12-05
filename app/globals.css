@@ -432,6 +432,14 @@ body {
   --button-ink: #ffe3d8;
 }
 
+.game-button--red {
+  --button-face: #df5b57;
+  --button-hover: #e96e69;
+  --button-light: #f68272;
+  --button-shade: #a83640;
+  --button-ink: #fff1cb;
+}
+
 .game-button:not(:disabled):hover {
   background-color: var(--button-hover);
 }

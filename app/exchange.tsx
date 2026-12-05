@@ -245,7 +245,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
 
         {screen === "guests" && (
           <>
-            <h1 id="exchange-title" ref={title} tabIndex={-1}>Choose your name</h1>
+            <h1 id="exchange-title" ref={title} tabIndex={-1}>Leadership 113</h1>
             {guestCaption && <p className="screen-caption" id="guest-caption">{guestCaption}</p>}
             <form className="guest-form" onSubmit={confirmGuest}>
               <div
@@ -315,6 +315,9 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
                 Check draw status
               </button>
             )}
+            <button className="game-button game-button--secondary game-button--red" onClick={returnToGuests} disabled={busy}>
+              Back
+            </button>
           </>
         )}
 
