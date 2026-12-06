@@ -359,7 +359,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
         {screen === "wishlist" && (
           <>
             <h1 id="exchange-title" ref={title} tabIndex={-1}>My wishlist</h1>
-            <p className="screen-caption">Add up to five gift ideas.</p>
+            <p className="screen-caption">Add at least 1 wishlist item, up to five.</p>
             <form className="exchange-wishlist" onSubmit={(event) => {
               event.preventDefault();
               saveCustomization({ wishlist: cleanWishlist(draftWishlist) });
