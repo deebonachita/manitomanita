@@ -167,21 +167,6 @@
       }
     },
     {
-      "id": "guest-shaun",
-      "name": "Shaun",
-      "avatar": {
-        "body": "man",
-        "outfit": "teal",
-        "skin": "peach",
-        "hair": "curls",
-        "color": "gold",
-        "eyewear": "square",
-        "headwear": "none",
-        "accessory": "none",
-        "detail": "mustache"
-      }
-    },
-    {
       "id": "guest-julius",
       "name": "Julius",
       "avatar": {
