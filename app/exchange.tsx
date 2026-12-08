@@ -46,6 +46,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
   const [sharedDrawStatus, setSharedDrawStatus] = useState<DrawStatus>("closed");
   const [guestId, setGuestId] = useState<string | null>(null);
   const [sharedHasPulled, setSharedHasPulled] = useState(false);
+  const [pulledIds, setPulledIds] = useState<readonly string[]>([]);
   const [demoDraw, setDemoDraw] = useState<ReadonlyMap<string, string> | null>(null);
   const [demoPulled, setDemoPulled] = useState<ReadonlySet<string>>(() => new Set());
   const [recipient, setRecipient] = useState<Guest | null>(null);
@@ -103,6 +104,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
       const roster = await loadRoster();
       setGuests(roster?.guests.length ? roster.guests : demoGuests);
       setSharedDrawStatus(roster?.drawStatus ?? "closed");
+      setPulledIds(roster?.pulledIds ?? []);
       setGuestId(null);
       setScreen("guests");
     } catch (error) {
@@ -131,6 +133,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
       if (!roster) throw new Error("The shared roster is unavailable. Try again.");
       setGuests(roster.guests);
       setSharedDrawStatus(roster.drawStatus);
+      setPulledIds(roster.pulledIds ?? []);
       setSharedHasPulled(roster.hasPulled ?? false);
       if (roster.guests.some(({ id }) => id === guest.id)) {
         setScreen("pull");
@@ -158,6 +161,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
       } else {
         setRecipient(await drawRecipient(guest.id));
         setSharedHasPulled(true);
+        setPulledIds((ids) => [...ids, guest.id]);
       }
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         setScreen("result");
@@ -168,6 +172,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
     } catch (error) {
       if (error instanceof RosterRequestError && error.code === "already-pulled") {
         setSharedHasPulled(true);
+        setPulledIds((ids) => (guest && !ids.includes(guest.id) ? [...ids, guest.id] : ids));
         return;
       }
       setError(error instanceof Error ? error.message : "Couldn’t pull a name. Try again.");
@@ -258,7 +263,7 @@ export default function Exchange({ demoDrawOpen }: { demoDrawOpen: boolean }) {
                   const { id, name } = entry;
                   const { avatar } = customizationFor(entry);
                   return (
-                    <label className="guest-option" key={id}>
+                    <label className={`guest-option${!isDemo && pulledIds.includes(id) ? " guest-option--pulled" : ""}`} key={id}>
                       <input
                         type="radio"
                         name="guest"

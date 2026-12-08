@@ -104,7 +104,7 @@ function getDrawStatus(roster: StoredRoster): DrawStatus {
 
 function publicRoster(roster: StoredRoster): SharedGuestRoster {
   const { version, guests } = roster;
-  return { version, guests, drawStatus: getDrawStatus(roster) };
+  return { version, guests, drawStatus: getDrawStatus(roster), pulledIds: roster.pulled ?? [] };
 }
 
 async function readStoredRoster() {

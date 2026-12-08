@@ -601,6 +601,11 @@ body {
   transform: translateY(-2px);
 }
 
+.guest-option--pulled .guest-tile {
+  filter: grayscale(1);
+  opacity: 0.5;
+}
+
 .guest-option input:checked + .guest-tile {
   border-color: var(--gold);
   background: #3b4a32;
